@@ -1,0 +1,24 @@
+{
+  "id": "5b0d3039-da65-47c4-817f-748bd6e32b1a",
+  "display_name": "informix",
+  "name": "informix",
+  "connector": {
+    "name": "Informix",
+    "version": "latest"
+  },
+  "properties": {
+    "Database": "testdb",
+    "Password": "SECURE:SE5pv/+Gx9Ef3f/I1SqbvuA0F0PTj9CC5EzMP7vpF9vqr1NG6MHdhUrP0i2btCMbWUFLF8Ne",
+    "Port": "9088",
+    "DELIMIDENT": "y",
+    "Host": "localhost",
+    "User": "informix"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 0
+  }
+}

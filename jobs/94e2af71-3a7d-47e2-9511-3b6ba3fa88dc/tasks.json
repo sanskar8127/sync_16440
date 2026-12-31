@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1055411891343593473,
+      "job_id": "94e2af71-3a7d-47e2-9511-3b6ba3fa88dc",
+      "query": "REPLICATE [dbo].[postgres_timezone_test_new1] WITH enableparallelreadpartitioning = 'false' SELECT * FROM [public].[postgres_timezone_test]",
+      "is_active": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "35e7b889-69a3-4c4f-933c-1867b09d69ea",
+  "display_name": "SQLServer_src",
+  "name": "sqlserver_src",
+  "connector": {
+    "name": "CData SQL",
+    "version": "latest"
+  },
+  "properties": {
+    "Server": "localhost",
+    "AuthScheme": "Password",
+    "Database": "test",
+    "Password": "SECURE:p/Q3f1VmXr1hfy0CJvIwZVIDHcox5jmprBqGzpnePlFdsh8rFukIbkMXo5w9bVmMIvaX3NaQfMs7",
+    "Port": "1433",
+    "Encrypt": "False",
+    "UseSSH": "False",
+    "User": "sa"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

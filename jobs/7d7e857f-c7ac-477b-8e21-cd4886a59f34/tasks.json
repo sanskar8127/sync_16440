@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1053948018639900673,
+      "job_id": "7d7e857f-c7ac-477b-8e21-cd4886a59f34",
+      "query": "REPLICATE [session] SELECT * FROM [dbo].[session]",
+      "is_active": true
+    }
+  ]
+}

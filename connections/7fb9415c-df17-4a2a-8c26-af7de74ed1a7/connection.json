@@ -1,0 +1,20 @@
+{
+  "id": "7fb9415c-df17-4a2a-8c26-af7de74ed1a7",
+  "display_name": "salesforceconn",
+  "name": "salesforceconn",
+  "connector": {
+    "name": "CData Salesforce",
+    "version": "latest"
+  },
+  "properties": {
+    "AuthScheme": "OAuthPKCE",
+    "Scope": "refresh_token api"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

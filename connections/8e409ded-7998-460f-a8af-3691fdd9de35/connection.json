@@ -1,0 +1,21 @@
+{
+  "id": "8e409ded-7998-460f-a8af-3691fdd9de35",
+  "display_name": "csvconn",
+  "name": "csvconn",
+  "connector": {
+    "name": "CData CSV",
+    "version": "latest"
+  },
+  "properties": {
+    "AuthScheme": "None",
+    "ConnectionType": "Local",
+    "URI": "C:\\csv_files"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

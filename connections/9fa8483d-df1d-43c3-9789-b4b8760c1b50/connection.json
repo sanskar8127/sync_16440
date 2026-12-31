@@ -1,0 +1,24 @@
+{
+  "id": "9fa8483d-df1d-43c3-9789-b4b8760c1b50",
+  "display_name": "saphana",
+  "name": "saphana",
+  "connector": {
+    "name": "CData SAPHANA",
+    "version": "latest"
+  },
+  "properties": {
+    "Server": "saphana.support.clouddataos.com",
+    "AuthScheme": "Password",
+    "Password": "SECURE:PNVr/D7tvOD1ekZrhz5+PVDwkB/9uLZzEIxbAws6viTIPYMdpifpCOXcmN6T1PGSp/eGCqpyiJG+bx8Jk/32UEjSxS8=",
+    "Database": "SYSTEMDB",
+    "Port": "39017",
+    "User": "SYSTEM"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

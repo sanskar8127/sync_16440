@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1055404180484788225,
+      "job_id": "c3d7723e-d699-428c-8ff1-1c3380153996",
+      "query": "REPLICATE [dbo].[Account_new1] SELECT * FROM [Salesforce].[Account]",
+      "is_active": true
+    }
+  ]
+}

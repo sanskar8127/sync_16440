@@ -1,0 +1,24 @@
+{
+  "id": "1954f79a-94bc-46c1-981e-d7ad41783936",
+  "display_name": "D365_BusinessCentral",
+  "name": "d365_businesscentral",
+  "connector": {
+    "name": "CData D365BusinessCentral",
+    "version": "26.0.9853.0"
+  },
+  "properties": {
+    "AuthScheme": "AzureServicePrincipal",
+    "OAuthClientId": "5a3e5529-fd98-45d0-8c76-154b4d248d0d",
+    "AzureTenant": "9a0d4126-63c3-4bd2-9e63-19d26e36f09e",
+    "OAuthClientSecret": "SECURE:Q4XttjEsQ3v0yCvl5f7nbFJcrMbylnoHa3Swrt9Q3MX/jeAmuAdraIsdnoQ8pkfzIo5z/S8EMSIalYDA8y+m1fExHdw4rFNjGz28ISspmfOwipuieHqQrA==",
+    "Company": "CRONUS USA, Inc.",
+    "OrganizationURL": "https://api.businesscentral.dynamics.com/v1.0/9a0d4126-63c3-4bd2-9e63-19d26e36f09e/ODataV4/"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

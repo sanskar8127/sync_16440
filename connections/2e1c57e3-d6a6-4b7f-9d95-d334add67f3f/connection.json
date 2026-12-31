@@ -1,0 +1,20 @@
+{
+  "id": "2e1c57e3-d6a6-4b7f-9d95-d334add67f3f",
+  "display_name": " A P  I j",
+  "name": "apij",
+  "connector": {
+    "name": "CData API",
+    "version": "latest"
+  },
+  "properties": {
+    "AuthScheme": "None",
+    "URI": "https://jsonplaceholder.typicode.com/posts/"
+  },
+  "labels": [],
+  "settings": {
+    "verbosity": 0,
+    "use_cdata_callback_url": 0,
+    "metadata_refresh_interval": 3600,
+    "use_sync_proxy": 1
+  }
+}

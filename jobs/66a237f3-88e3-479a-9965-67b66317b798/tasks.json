@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1055406871214690305,
+      "job_id": "66a237f3-88e3-479a-9965-67b66317b798",
+      "query": "REPLICATE [dbo].[ORACLE_TIMEZONE_TEST_new2] WITH enableparallelreadpartitioning = 'false' SELECT * FROM [ADMIN].[ORACLE_TIMEZONE_TEST]",
+      "is_active": true
+    }
+  ]
+}

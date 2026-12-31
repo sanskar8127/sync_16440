@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": 1055729153350963201,
+      "job_id": "7b0442e8-8bd7-4a3e-b44e-37d8ecf86511",
+      "query": "REPLICATE [account] SELECT * FROM [db2].[account]",
+      "is_active": true
+    },
+    {
+      "id": 1055729153350963203,
+      "job_id": "7b0442e8-8bd7-4a3e-b44e-37d8ecf86511",
+      "query": "REPLICATE [accounts] SELECT * FROM [db2].[accounts]",
+      "is_active": true
+    }
+  ]
+}

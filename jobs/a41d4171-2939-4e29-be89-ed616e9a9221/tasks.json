@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "id": 1055370883545305089,
+      "job_id": "a41d4171-2939-4e29-be89-ed616e9a9221",
+      "query": "REPLICATE [Employees] ([newcol] VARCHAR(20)) SELECT [EmployeeID], [FirstName], [LastName], [Email], [Age], [Salary], [JoiningDate], UPPER([LastName]) AS [newcol] FROM [dbo].[Employees]",
+      "is_active": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "41a3504d-319d-49ed-ac5c-8bfec6b01d3d",
+  "name": "ewfer",
+  "pipeline_id": null,
+  "type": 4,
+  "destination_connector": "mysqlconn",
+  "trigger": {
+    "type": ""
+  },
+  "alerts": {
+    "send_email": false,
+    "email_to": "",
+    "email_error_only": false
+  },
+  "properties": {
+    "enable_parallel_processing": false,
+    "worker_pool": 2,
+    "verbosity": 2,
+    "command_timeout": 300
+  },
+  "labels": []
+}
